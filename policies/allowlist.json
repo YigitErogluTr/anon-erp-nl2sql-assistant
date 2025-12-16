@@ -1,0 +1,8 @@
+{
+  "tables": [
+    "ERP_TABLE_1",
+    "ERP_TABLE_2",
+    "ERP_VIEW_SALES",
+    "ERP_VIEW_PURCHASES"
+  ]
+}
